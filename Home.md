@@ -1,1 +1,1 @@
-Welcome to the ebel-dlx wiki!
+Documentation for the EBEL DLX Simulator by Etienne Bergeron and Eric Lesage
