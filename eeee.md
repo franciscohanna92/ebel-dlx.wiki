@@ -1,1 +1,0 @@
-Documentation for the EBEL DLX Simulator by Etienne Bergeron and Eric Lesage
